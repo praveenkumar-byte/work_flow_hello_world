@@ -1,0 +1,11 @@
+name: print-name
+on:
+  push:
+    branches:
+      - main
+jobs:
+  printMessage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print-name
+        run: echo "print-name exists on main"
